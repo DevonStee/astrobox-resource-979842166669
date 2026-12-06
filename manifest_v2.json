@@ -85,6 +85,16 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "MD EDGE ROLL",
+        "description": "MD EDGE ROLL — rolling along the edge, pink, purple and cyan\nThe hour sits in the middle; the little wheel on the edge shows the minute, and one lap is one hour. Free to take.\nCurrently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6\nUpdate: made Smart Band 9 Pro / 10 Pro versions, and also added a REDMI Watch 6 version\nTo see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      },
+      "ja": {
+        "name": "MD EDGE ROLL",
+        "description": "MD EDGE ROLL — 縁を転がる、ピンク・パープル・シアン\n時は中央に、縁の小さな車輪に分が書かれていて、一周で1時間です。ご自由にどうぞ。\n現在、Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6に対応しています。\n更新：Smart Band 9 Pro / 10 Pro版を作り、REDMI Watch 6版も追加しました。\n動きや常時表示(AOD)、使い方は小紅書（RedNote）@叫我Brin就好 をご覧ください。"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
